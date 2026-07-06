@@ -1,0 +1,1 @@
+Vous trouverez ici les infos sur le déroulé de la formation ECODEV pour la session Simplon de Rennes (été 2026).
