@@ -7,7 +7,7 @@ Qu'est-ce qui s'est moins bien passé ?
 J'ai besoin d'aide sur...
 Je passe la parole à...
 1 minute chacun. 
-## # Veille quotidienne : 9h30-10h
+## Veille quotidienne : 9h30-10h
 Creedengo / SonarQube.
 ## Sensibilisation écoconception : 10h-12h30
 # Après-midi : 13h30 - 17h
