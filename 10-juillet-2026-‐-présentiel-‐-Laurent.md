@@ -13,8 +13,7 @@ Reprenons le déroulé de la semaine :
 ### Modélisation d'un service numérique
 4 groupes sont constitués pour analyser les impacts environnementaux de Simplonline.
 L'UF considérée est : "Rendre un brief une fois par semaine pendant 6 mois, depuis un ordinateur portable".
-* Groupe 1 : utilisez l'outil e-footprint pour modéliser l'UF retenue pour votre projet individuel.
-* https://e-footprint.boavizta.org/
+* Groupe 1 : utilisez l'outil e-footprint pour modéliser l'UF retenue pour votre projet individuel. https://e-footprint.boavizta.org/
 * Groupe 2 : réalisez une ACV de type Screening
 * Groupe 3 : utilisez l'ESQCV
 * Groupe 4 : utilisez le Bilan Produit de l'ADEME. 
