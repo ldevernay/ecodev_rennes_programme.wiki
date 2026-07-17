@@ -10,5 +10,5 @@ Rendez-vous de suivi de projet avec Laurent : 45 minutes chacun, pas une de plus
 15h-15h45 : Thomas
 15h45-16h30 : Florentin
 
-**N'oubliez pas de rendre le brief 3 avant le 19 août minuit !**   
+**N'oubliez pas de rendre le brief 3 avant le 20 août minuit !**   
 **Aussi, n'oubliez pas de rendre la première version de votre dossier professionnel et de vos slides pour le 19 août minuit. On prévoit un oral blanc le 26 août.**  
