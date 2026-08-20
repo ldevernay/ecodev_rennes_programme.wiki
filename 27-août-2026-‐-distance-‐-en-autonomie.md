@@ -7,6 +7,6 @@ Simulation d'oraux blancs : 45 minutes chacun, pas une de plus !
 
 13h30-14h15 : Karim  
 14h15-15h : Cédric  
-15h-15h45 : Ernestine 
+15h-15h45 : Ernestine  
 15h45-16h30 : Katell
 
