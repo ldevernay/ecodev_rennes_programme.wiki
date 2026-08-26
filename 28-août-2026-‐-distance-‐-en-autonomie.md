@@ -6,5 +6,5 @@ Simulation d'oraux blancs : 45 minutes chacun, pas une de plus !
   
 13h30-14h15 : Nadège  
 14h15-15h : Ambroise  
-15h-15h45 : Thomas
+15h-15h45 : Thomas  
 15h45-16h30 : Florentin
